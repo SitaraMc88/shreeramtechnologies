@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: sriram-technologies-api
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: MONGODB_URI
+        scope: build,runtime
+      - key: JWT_SECRET
+        scope: build,runtime
+      - key: CLOUDINARY_CLOUD_NAME
+        scope: build,runtime
+      - key: CLOUDINARY_API_KEY
+        scope: build,runtime
+      - key: CLOUDINARY_API_SECRET
+        scope: build,runtime
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 5000
