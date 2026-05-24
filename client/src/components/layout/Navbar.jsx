@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, NavLink } from 'react-router-dom'
 import { FiMenu, FiX, FiSmartphone } from 'react-icons/fi'
 import { companyInfo } from '../../data/sampleData'
+import logoImg from '../../assets/logo.svg'
 
 const links = [
   { path: '/', label: 'Home' },
@@ -20,10 +21,8 @@ const Navbar = () => {
     <header className="sticky top-0 z-50 border-b border-white/10 bg-[#020617]/90 backdrop-blur-xl">
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         <Link to="/" className="flex items-center gap-3 text-white">
-          <div className="rounded-2xl bg-gradient-to-r from-primary to-accent px-3 py-2 text-sm font-bold uppercase tracking-[0.15em] text-white shadow-glow">
-            STR
-          </div>
-          <div>
+          <img src={logoImg} alt="Shreeram Technologies logo" className="h-12 w-auto rounded-2xl border border-white/10 bg-slate-950/10 p-1 object-contain" />
+          <div className="hidden sm:block">
             <p className="text-sm text-slate-300">SRIRAM TECHNOLOGIES</p>
             <p className="text-xs text-slate-500">Reliable WiFi. Smart Security.</p>
           </div>
